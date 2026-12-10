@@ -20,13 +20,13 @@
 2_1NBI,TEMP_0ia2m3d0yvmif013hc7ug0w3xd9d.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
 2_1NBI,TEMP_0ia2m3d0yvmif013hc7ug0w3xd9d.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
 2_1NBI,TEMP_0ia2m3d0yvmif013hc7ug0w3xd9d.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",660,11
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12132,22
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",130,7
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_1aTasasdepobreza,TEMP_1xuwiiq07v62jh1750px20z4hhyi.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",660,11
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14025,22
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",147,7
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_1aTasasdepobreza,TEMP_0kr7on70lub5io18zd3up1780rx2.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",763,11
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12132,22
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",130,7
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
@@ -34,41 +34,41 @@
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
 2_1bPobrezahogares,TEMP_1dy4a4h19iv2jn19yk0l20xjnxpd.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",660,11
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",13042,22
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",136,7
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_2aSeg_social_General,TEMP_151qhwf01nh4q81dqlhar1noo09e.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",708,11
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",13042,22
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",136,7
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_2bAUH,TEMP_0qj2e7n099kugl1cs2nsa1n4wqxn.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",708,11
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",13042,22
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",136,7
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_2cAAFF,TEMP_176g64a0hycmbi1ej4ar90bnvu6u.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",708,11
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",13042,22
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",136,7
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_2dAsignacinembarazo,TEMP_1kyoswd1ypypf518dyjag1re9dx5.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",708,11
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",13042,22
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",136,7
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-2_2ePensinmadre7hijos,TEMP_0nzx3zr1tmje581bvvzqx108ubr4.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",708,11
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14322,22
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",149,7
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_2aSeg_social_General,TEMP_12cs4zx06v6yhk10rkygd1kek31y.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",767,11
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14322,22
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",149,7
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_2bAUH,TEMP_0xkl0j816zwu2p1f5chve1yak26d.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",767,11
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14322,22
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",149,7
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_2cAAFF,TEMP_12kxjec0ghk4u110fxrs207e673x.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",767,11
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14322,22
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",149,7
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_2dAsignacinembarazo,TEMP_1aw76tk1t4flhb1fldids0nv0p8s.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",767,11
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14322,22
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",149,7
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+2_2ePensinmadre7hijos,TEMP_1wu9kzf1biuq3k16zwse50z1y810.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",767,11
 2_3Seguridadalimentaria,TEMP_11f6ecj1myhx3j1dk2bzb1clwfhk.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12987,22
 2_3Seguridadalimentaria,TEMP_11f6ecj1myhx3j1dk2bzb1clwfhk.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
 2_3Seguridadalimentaria,TEMP_11f6ecj1myhx3j1dk2bzb1clwfhk.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
@@ -139,55 +139,55 @@
 3_2aEstablecimientosCaracteristicas,TEMP_18a43z81gojhoj1d5m1ik1mo14ct.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
 3_2aEstablecimientosCaracteristicas,TEMP_18a43z81gojhoj1d5m1ik1mo14ct.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
 3_2aEstablecimientosCaracteristicas,TEMP_18a43z81gojhoj1d5m1ik1mo14ct.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",698,11
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12835,22
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_2bEstablecimientosOfertayciclosNI,TEMP_0lykyeh1p96cpg10z5bng1m9dcgi.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",698,11
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12462,22
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",131,7
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_2cEstablecimientoselectricidad,TEMP_18c05r00kxm2qa191dz6i1mqm5hb.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",674,11
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12462,22
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",131,7
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_2dEstablecimientosAccesoainternet,TEMP_17lry8r1kpm08d15smqln1jf7jp1.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",674,11
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12156,22
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",130,7
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_2eEstablecimientosEntregadealimentos,TEMP_1a9as9x1c1b52112yhf3g0vaj9mc.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",660,11
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12835,22
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_2eEstablecimientosLaboratorioinformtica,TEMP_0xnjuz10dxlcsx1h0anyc18tdc2p.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",698,11
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12835,22
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_3aMatrculaECCaractersticas,TEMP_1divrly0w4pp7s1837e0p0va9rx2.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",698,11
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12835,22
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-3_3bMatrculaECNivelInicial,TEMP_0kbnr3j1yzg30h10srgh61ud4oum.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",698,11
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_2bEstablecimientosOfertayciclosNI,TEMP_0m9cho60q6p28z1c6sjmm09rm3ko.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_2cEstablecimientoselectricidad,TEMP_1eg0n7f1rferv41792bz516e9o5b.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_2dEstablecimientosAccesoainternet,TEMP_0zwgcii14h9tln11xptlk00lf9gm.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14181,22
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_2eEstablecimientosEntregadealimentos,TEMP_0zkw16k1nbuaz01cdwb2s0g6sz5d.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",766,11
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_2eEstablecimientosLaboratorioinformtica,TEMP_13dvt8h1ehg9si1bx8bql0wax1ar.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_3aMatrculaECCaractersticas,TEMP_0hparg70a17cl815p6adn1oem7m9.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14157,22
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+3_3bMatrculaECNivelInicial,TEMP_14zkivg0wrvzps1e7rrjm1fo4411.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",765,11
 3_3cMatrculaECNivelPrimario,TEMP_0n973og0xezmgf0ztk8o41rwowhz.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",12835,22
 3_3cMatrculaECNivelPrimario,TEMP_0n973og0xezmgf0ztk8o41rwowhz.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",135,7
 3_3cMatrculaECNivelPrimario,TEMP_0n973og0xezmgf0ztk8o41rwowhz.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
@@ -482,17 +482,17 @@
 8_3aNNyAmigrantes_Losmigrantesenloscensosnacionales,TEMP_0t5lmcr0gr1g3a14dnr7a0zutyiq.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
 8_3aNNyAmigrantes_Losmigrantesenloscensosnacionales,TEMP_0t5lmcr0gr1g3a14dnr7a0zutyiq.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
 8_3aNNyAmigrantes_Losmigrantesenloscensosnacionales,TEMP_0t5lmcr0gr1g3a14dnr7a0zutyiq.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",763,11
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14045,22
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",147,7
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_00jpj5j1t405n0158ouxf0aj2799.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",763,11
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14045,22
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",147,7
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
-8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0qrlz2f14dahxl16uef4m0zximou.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",763,11
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14185,22
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+8_3bNNyAmigrantes_Losmigrantesenlasreasurbanas,TEMP_13m7ex80g7rjt01guee7y0sn4shg.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",766,11
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Datos_E76A2789C0C0403C8522440D998704F2""",14185,22
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Grupos Indicadores_80F403D81C66448DB95D3484EA9601FB""",148,7
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Tableros_4B7E936B713A46E09A688BE3B557C7FB""",2,7
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""provincia.shp_62D62B83F60E430CB2E4544483D1F16A""",24,10
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Temas_1EB48C7DA90F40468E6E2140C9DFBF4E""",2,4
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Configuracion_70F75B593A84437096A6459916C3B121""",1,12
+8_3cNNyAmigrantes_Losmigrantesenlosregistrosadministrativos,TEMP_0dmqj5x0zk7g2a1ffhvqe0gg41yy.hyper,"""Extract""","""Extract"".""Indicadores_F269C9F3A1A74D299CBC3D2526527AB4""",766,11

@@ -3,17 +3,17 @@
 - Workbooks configured: **71**
 - Dashboards generated: **71**
 - Dashboard datasets: **71**
-- Indicator links: **761**
-- Data rows published: **14,016**
+- Indicator links: **765**
+- Data rows published: **14,293**
 - Families: **{'F01': 69, 'F02': 2}**
 - Dashboards without valid data rows: **0**
 
 ## Data types
 
-- SERIE_TEMPORAL: **6,233**
-- MAPA: **4,017**
-- APERTURA: **2,827**
-- DISTRIBUCION: **939**
+- SERIE_TEMPORAL: **6,438**
+- MAPA: **4,065**
+- APERTURA: **2,849**
+- DISTRIBUCION: **941**
 
 ## Quality checks
 

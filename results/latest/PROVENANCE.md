@@ -1,6 +1,6 @@
 # Provenance
 
-- Workflow run: 34201432535
-- Source commit: e4b8f3dd435a7c777347dfcb1924b2d9f10f0556
-- Generated at (UTC): 2026-09-08T07:58:02Z
+- Workflow run: 48627674167
+- Source commit: dca59163aa791cb98d9b4f9d56599d249eafd66c
+- Generated at (UTC): 2026-12-10T19:30:31Z
 - Full raw package: GitHub Actions artifact ladefe-tableau-probe

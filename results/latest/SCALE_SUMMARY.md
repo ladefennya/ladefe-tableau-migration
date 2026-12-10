@@ -5,7 +5,7 @@
 - Failed: **0**
 - Structural families: **2**
 - Exact duplicate Hyper groups: **0**
-- Repeated table-sample groups: **23**
+- Repeated table-sample groups: **27**
 
 ## Structural families
 
