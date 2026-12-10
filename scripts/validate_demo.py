@@ -119,7 +119,7 @@ def main() -> int:
             assert indicator is not None, f"Orphan indicator in {path}: {row.get('indicatorId')}"
             value = display_value(row, indicator)
             assert value is not None, f"Non-numeric display value in {path}"
-            if FACTORS.get(indicator.get("unitCode")) and number(row.get("aux")) not in (None, 0) and value != number(row.get("value")):
+            if FACTORS.get(indicator.get("unitCode")) and number(row.get("aux")) not in (None, 0) and value != number(row.get("rawValue", row.get("value"))):
                 derived_rows += 1
 
     geo_path = args.demo / "provincias.geojson"
@@ -131,9 +131,18 @@ def main() -> int:
 
     auh = json.loads((args.demo / "data/2-2bauh.json").read_text(encoding="utf-8"))
     indicators = {str(row["id"]): row for row in auh["indicators"]}
-    buenos_aires = next(row for row in auh["rows"] if str(row["indicatorId"]) == "218" and row.get("geoName") == "BUENOS AIRES")
-    actual = display_value(buenos_aires, indicators["218"])
-    assert math.isclose(actual, 34.15, abs_tol=0.02), f"AUH coverage regression: {actual}"
+    # Caso testigo: cobertura AUH en Buenos Aires (numerador / denominador * 100), fijado por año publicado.
+    # Cuando La Defe publica un año nuevo, este control falla hasta que una persona revise el valor contra Tableau
+    # y agregue el año con su evidencia. Nunca se reemplaza un año ya revisado.
+    # 2025: 1.512.200 / 4.427.790 (extracción 2026-09-08). 2026: 1.510.140 / 4.292.740 (libro 2_2bAUH, carga 2026-11-13, extracción 2026-12-10).
+    reviewed = {2025: 34.15, 2026: 35.18}
+    rows_ba = [row for row in auh["rows"] if str(row["indicatorId"]) == "218" and row.get("geoName") == "BUENOS AIRES"]
+    assert rows_ba, "AUH witness row (indicator 218, Buenos Aires) is missing"
+    latest = max(rows_ba, key=lambda row: int(row["year"]))
+    year = int(latest["year"])
+    assert year in reviewed, f"AUH witness: new published year {year} needs a reviewed expected value"
+    actual = display_value(latest, indicators["218"])
+    assert math.isclose(actual, reviewed[year], abs_tol=0.02), f"AUH coverage regression for {year}: {actual}"
 
     app = (args.demo / "app.js").read_text(encoding="utf-8")
     assert "function companion" not in app, "Heuristic companion views must not return"
